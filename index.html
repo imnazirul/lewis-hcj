@@ -11,6 +11,7 @@
 <body>
     <!-- Hero Section -->
     <section class="hero-section">
+        <div class="container">
         <!-- Navbar -->
         <nav class="navbar">
             <div class="logo">
@@ -67,12 +68,14 @@
             
             </div>
         </div>
+        </div> <!-- end .container -->
     </section>
 
     <!-- Payment Methods Section -->
     <section class="payment-methods">
-        <h3>Securely Integrated Payments</h3>
-        <div class="payment-logos">
+        <div class="container">
+            <h3>Securely Integrated Payments</h3>
+            <div class="payment-logos">
             <img src="./public/GooglePay.png" alt="Google Pay">
             <img src="./public/AmericanExpress.png" alt="American Express">
             <img src="./public/ApplePay.png" alt="Apple Pay">
@@ -80,162 +83,298 @@
             <img src="./public/Stripe.png" alt="Stripe">
             <img src="./public/Payoneer.png" alt="Payoneer">
             <img src="./public/Visa.png" alt="Visa">
+            </div>
         </div>
     </section>
 
     <!-- One Dashboard Section -->
     <section class="one-dashboard-section">
-        <h2 class="section-title">One Dashboard. Every Account.</h2>
-        <p class="section-subtitle">Consolidate all your accounts in one place. Track debt, credit, savings, and investments. Monitor balances, track transactions, and see your financial picture at a glance.</p>
-        <div class="dashboard-preview">
-            <img src="./public/dash.jpeg" alt="Complete Dashboard View">
+        <div class="container">
+            <h2 class="section-title">One Dashboard. Every Account.</h2>
+            <p class="section-subtitle">Consolidate all your accounts in one place. Track debt, credit, savings, and investments. Monitor balances, track transactions, and see your financial picture at a glance.</p>
+            <div class="dashboard-preview">
+                <img src="./public/dash.jpeg" alt="Complete Dashboard View">
+            </div>
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials-section">
-        <div class="testimonials-container">
+     <section class="testimonials-section">
+        <div class="container testimonials-container">
             <h2 class="testimonials-title">Hear from Our Satisfied Clients</h2>
-            
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">LD</div>
-                        <div class="author-info">
-                            <h4>Laura Davis</h4>
-                            <p>Freelance Graphic Designer</p>
+            <div class="marquee-container">
+                <!-- Column 1 -->
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">LD</div>
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The clean dashboard is exactly what I needed for my monthly banking.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DL</div>
+                            <div class="author-info">
+                                <h4>David Lopez</h4>
+                                <p>Software Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Simple, clear, and genuinely helpful. I check it every morning to stay on track.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JB</div>
+                            <div class="author-info">
+                                <h4>James Brown</h4>
+                                <p>Retail Manager</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">LD</div>
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The clean dashboard is exactly what I needed for my monthly banking.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DL</div>
+                            <div class="author-info">
+                                <h4>David Lopez</h4>
+                                <p>Software Engineer</p>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="testimonial-card">
-                    <p class="testimonial-text">It's subtle, no confusion. MoneyClean keeps things simple so I can focus on what matters most.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">RA</div>
-                        <div class="author-info">
-                            <h4>Rachel Adams</h4>
-                            <p>Small Business Owner</p>
+                <!-- Column 2 -->
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">It's subtle, no confusion. MoneyClean keeps things simple so I can focus on what matters most.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RA</div>
+                            <div class="author-info">
+                                <h4>Rachel Adams</h4>
+                                <p>Small Business Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">I love having a finance assistant in my pocket. Helps me track everything without the stress.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SJ</div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Marketing Manager</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The interface is intuitive and the insights are incredibly valuable for my business decisions.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">TC</div>
+                            <div class="author-info">
+                                <h4>Tom Chen</h4>
+                                <p>Startup Founder</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">It's subtle, no confusion. MoneyClean keeps things simple so I can focus on what matters most.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RA</div>
+                            <div class="author-info">
+                                <h4>Rachel Adams</h4>
+                                <p>Small Business Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">I love having a finance assistant in my pocket. Helps me track everything without the stress.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SJ</div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Marketing Manager</p>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="testimonial-card">
-                    <p class="testimonial-text">The clean dashboard is exactly what I needed for my monthly banking.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">DL</div>
-                        <div class="author-info">
-                            <h4>David Lopez</h4>
-                            <p>Software Engineer</p>
+                <!-- Column 3 -->
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MG</div>
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="testimonial-card">
-                    <p class="testimonial-text">I love having a finance assistant in my pocket. Helps me track everything without the stress.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">SJ</div>
-                        <div class="author-info">
-                            <h4>Sarah Johnson</h4>
-                            <p>Marketing Manager</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AW</div>
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="testimonial-card">
-                    <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">MG</div>
-                        <div class="author-info">
-                            <h4>Mike Green</h4>
-                            <p>Financial Advisor</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The automated categorization saves me hours every month. Brilliant feature!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">KR</div>
+                            <div class="author-info">
+                                <h4>Kevin Rodriguez</h4>
+                                <p>Accountant</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="testimonial-card">
-                    <p class="testimonial-text">Simple, clear, and genuinely helpful. I check it every morning to stay on track.</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">JB</div>
-                        <div class="author-info">
-                            <h4>James Brown</h4>
-                            <p>Retail Manager</p>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MG</div>
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AW</div>
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+        </div>
     </section>
+
+
+    <!-- Banner Section -->
+    <!-- <section class="banner-section">
+        <div class="banner-overlay"></div>
+        <div class="banner-content">
+            <h1>Your Finances, Finally in Focus</h1>
+            <p>Start tracking smarter today — it only takes a minute to get set up.</p>
+            <a href="#" class="cta-button">
+                Get Started — It's Free
+                <span class="arrow">→</span>
+            </a>
+        </div>
+    </section> -->
 
     <!-- FAQ Section -->
-    <section class="faq-section">
+     <section class="faq-section">
         <div class="faq-container">
-            <div class="faq-header">
-                <div>
-                    <h2 class="faq-title">Your Financial Flow, Month to Month</h2>
-                    <p class="faq-subtitle">Visualize how your income compares to your expenses with intuitive charts. No surprises. Just financial clarity.</p>
-                </div>
-                <div class="faq-highlight">
-                    <strong>Can I set custom spending categories and track them over time?</strong><br><br>
-                    Yes! You can create custom categories, set spending limits for each category, and track your progress over time. MoneyClean will alert you when you're approaching your limits.
-                </div>
+            <!-- Left Side - Content -->
+            <div class="faq-content">
+                <h2 class="faq-title">Your Financial Flow, Month to Month</h2>
+                <p class="faq-subtitle">
+                    Visualize how your income compares to your expenses with intuitive charts. No surprises. Just financial clarity.
+                </p>
             </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    How often is my financial data updated?
-                    <span>+</span>
-                </button>
-                <div class="faq-answer">
-                    Your financial data is updated in real-time as transactions occur, ensuring you always have the most current information.
+            <!-- Right Side - FAQ List -->
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How often is my financial data updated?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Your financial data is updated in real-time as transactions occur, ensuring you always have the most current information about your spending and income.
+                    </div>
                 </div>
-            </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Does MoneyClean support international currencies?
-                    <span>+</span>
-                </button>
-                <div class="faq-answer">
-                    Yes, MoneyClean supports multiple international currencies and automatically converts them for unified reporting.
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Does MoneySeen support international currencies?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Yes, MoneySeen supports multiple international currencies and automatically converts them for unified reporting and analysis.
+                    </div>
                 </div>
-            </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Can I get bill reminders and alerts?
-                    <span>+</span>
-                </button>
-                <div class="faq-answer">
-                    You can set up custom bill reminders and spending alerts to help you stay on top of your finances.
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I get bill reminders and alerts?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        You can set up custom bill reminders and spending alerts to help you stay on top of your finances and never miss important payments.
+                    </div>
                 </div>
-            </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Is there a mobile app available?
-                    <span>+</span>
-                </button>
-                <div class="faq-answer">
-                    Yes, MoneyClean is available on both iOS and Android devices with full feature parity to the web version.
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is there a mobile app available?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Yes, MoneySeen is available on both iOS and Android devices with full feature parity to the web version.
+                    </div>
                 </div>
-            </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Can I share my account with a partner or advisor?
-                    <span>+</span>
-                </button>
-                <div class="faq-answer">
-                    Yes, you can securely share access with trusted partners or financial advisors with customizable permission levels.
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I share my account with a partner or advisor?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Yes, you can securely share access with trusted partners or financial advisors with customizable permission levels.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What happens if I miss a payment or bill?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        MoneySeen will send you notifications and reminders before due dates, and can help you set up automatic payments to avoid missed bills.
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-
     <!-- Smart Budgets Section -->
     <section class="smart-budgets-section">
-        <div class="smart-budgets-container">
+        <div class="container smart-budgets-container">
             <div class="smart-budgets-visual">
                 <img src="./public/budget.png" alt="Smart Budget Interface">
             </div>
@@ -249,7 +388,7 @@
 
     <!-- Financial Flow Section -->
     <section class="financial-flow-section">
-        <div class="financial-flow-container">
+        <div class="container financial-flow-container">
             <div class="financial-flow-content">
                 <h2>Your Financial Flow, Month to Month</h2>
                 <p>Visualize how your income compares to your expenses with intuitive charts. No surprises. Just financial clarity.</p>
@@ -262,7 +401,7 @@
 
     <!-- Transactions Section -->
     <section class="transactions-section">
-        <div class="transactions-container">
+        <div class="container transactions-container">
             <div class="transactions-visual">
                 <img src="/placeholder.svg?height=400&width=500" alt="Transaction History">
             </div>
@@ -274,40 +413,77 @@
         </div>
     </section>
 
-    <script src="./js/mobile-menu.js"></script>
-    <script>
-        // FAQ Toggle Functionality
-        document.querySelectorAll('.faq-question').forEach(button => {
-            button.addEventListener('click', () => {
-                const faqItem = button.parentElement;
-                const isActive = faqItem.classList.contains('active');
-                
-                // Close all FAQ items
-                document.querySelectorAll('.faq-item').forEach(item => {
-                    item.classList.remove('active');
-                    item.querySelector('.faq-question span').textContent = '+';
-                });
-                
-                // Open clicked item if it wasn't active
-                if (!isActive) {
-                    faqItem.classList.add('active');
-                    button.querySelector('span').textContent = '−';
-                }
-            });
-        });
 
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-    </script>
+     <!-- Footer Section -->
+    <section class="footer-section">
+        <div class="footer-overlay"></div>
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="./public/logo.png" alt="MoneySeen Logo">
+                    </div>
+                    <p class="footer-description">
+                        MoneySeen gives you more than Day-Day tracking,
+                        it's financial clarity that follows.
+                    </p>
+                    <div class="app-buttons">
+                        <img src="./public/apple.png" alt="Apple Store" class="app-button">
+                        <img src="./public/google.png" alt="Google Play" class="app-button">
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Mobile</a></li>
+                        <li><a href="#">Plus & Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Papers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Social Media</h3>
+                    <ul>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="newsletter">
+                <div class="newsletter-text">
+                    <h3>Newsletter Signup</h3>
+                    <p>Stay updated with relevant financial tips</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email">
+                    <button type="submit" class="newsletter-button">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© Copyright 2025</div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./js/mobile-menu.js"></script>
+    <script src="./js/faq.js"></script>
+    <script src="./js/testimonial.js"></script>
 </body>
 </html>
