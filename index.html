@@ -125,7 +125,7 @@
                 </div>
                 <div class="md:w-[512px] ">
                     <h3 class="heading_1">Smart Budgets That Keep You on Track</h3>
-                    <p class="paragraph">Whether it's monthly expenses or long-term goals, MoneyClean
+                    <p class="paragraph mt-3">Whether it's monthly expenses or long-term goals, MoneyClean
                         helps you break down your expenses and stay within your limits.</p>
                 </div>
             </div>
@@ -138,11 +138,11 @@
         <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
                 <h2 class="heading_1">Your Financial Flow, Month to Month</h2>
-                <p class="paragraph">Visualize how your income compares to your expenses with intuitive charts. No
+                <p class="paragraph mt-3">Visualize how your income compares to your expenses with intuitive charts. No
                     surprises. Just financial clarity.</p>
             </div>
             <div class="flex justify-center">
-                <img src="./public/digit code.png" alt="Financial Flow Chart" class="max-w-xs w-full h-auto">
+                <img src="./public/digit code.png" alt="Financial Flow Chart" class="w-full h-auto">
             </div>
         </div>
     </section>
@@ -174,117 +174,195 @@
     <section class="bg-white py-20 overflow-hidden">
         <div class="max-w-6xl mx-auto">
             <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Hear from Our Satisfied Clients</h2>
-            <div class="flex gap-8 h-[600px] overflow-hidden">
+            <div class="marquee-container">
                 <!-- Column 1 -->
-                <div class="flex flex-col gap-8 animate-[marquee-up_20s_linear_infinite]">
-                    <!-- Testimonial Cards (repeat as needed) -->
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">MoneyClean helps me stay
-                            organized without overwhelming me with features.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Laura Davis</h4>
-                                <p class="text-gray-500 text-sm">Freelance Graphic Designer</p>
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">The clean dashboard is
-                            exactly what I needed for my monthly banking.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">David Lopez</h4>
-                                <p class="text-gray-500 text-sm">Software Engineer</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The clean dashboard is exactly what I needed for my monthly banking.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>David Lopez</h4>
+                                <p>Software Engineer</p>
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">Simple, clear, and genuinely
-                            helpful. I check it every morning to stay on track.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">James Brown</h4>
-                                <p class="text-gray-500 text-sm">Retail Manager</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Simple, clear, and genuinely helpful. I check it every morning to stay on track.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>James Brown</h4>
+                                <p>Retail Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The clean dashboard is exactly what I needed for my monthly banking.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>David Lopez</h4>
+                                <p>Software Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Simple, clear, and genuinely helpful. I check it every morning to stay on track.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>James Brown</h4>
+                                <p>Retail Manager</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <!-- Column 2 -->
-                <div class="flex flex-col gap-8 animate-[marquee-down_25s_linear_infinite] -mt-10">
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">MoneyClean helps me stay
-                            organized without overwhelming me with features.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Laura Davis</h4>
-                                <p class="text-gray-500 text-sm">Freelance Graphic Designer</p>
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">The clean dashboard is
-                            exactly what I needed for my monthly banking.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">David Lopez</h4>
-                                <p class="text-gray-500 text-sm">Software Engineer</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The automated categorization saves me hours every month. Brilliant feature!</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Kevin Rodriguez</h4>
+                                <p>Accountant</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The automated categorization saves me hours every month. Brilliant feature!</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Kevin Rodriguez</h4>
+                                <p>Accountant</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <!-- Column 3 -->
-                <div class="flex flex-col gap-8 animate-[marquee-up_30s_linear_infinite] -mt-20">
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">The reminders and breakdowns
-                            are a game-changer. I know exactly where my money is going.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Mike Green</h4>
-                                <p class="text-gray-500 text-sm">Financial Advisor</p>
+                <div class="marquee-column">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">Finally, a financial app
-                            that doesn't make me feel overwhelmed. Clean and effective.</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Anna Wilson</h4>
-                                <p class="text-gray-500 text-sm">Teacher</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="bg-gray-50 p-8 rounded-2xl min-h-[200px] border border-gray-200 relative flex-shrink-0 hover:-translate-y-1 hover:shadow-lg transition">
-                        <p class="italic text-gray-600 mb-6 pt-4 leading-relaxed text-base">The automated categorization
-                            saves me hours every month. Brilliant feature!</p>
-                        <div class="flex items-center gap-4">
-                            <img src="./public/user.png" alt="User Avatar"
-                                class="w-12 h-12 rounded-full bg-gradient-to-br from-lime-500 to-lime-400">
-                            <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Kevin Rodriguez</h4>
-                                <p class="text-gray-500 text-sm">Accountant</p>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">MoneyClean helps me stay organized without overwhelming me with features.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Laura Davis</h4>
+                                <p>Freelance Graphic Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">The reminders and breakdowns are a game-changer. I know exactly where my money is going.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Mike Green</h4>
+                                <p>Financial Advisor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Finally, a financial app that doesn't make me feel overwhelmed. Clean and effective.</p>
+                        <div class="testimonial-author">
+                            <img src="./public/user.png" alt="User Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Anna Wilson</h4>
+                                <p>Teacher</p>
                             </div>
                         </div>
                     </div>
@@ -319,7 +397,7 @@
                 <div>
                     <div class="flex flex-col divide-y divide-gray-200">
                         <!-- FAQ Item -->
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -329,13 +407,13 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>Your financial data is updated in real-time as transactions occur. Most bank
                                     connections sync automatically multiple times per day, ensuring you always have the
                                     most current view of your finances.</p>
                             </div>
                         </div>
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -345,13 +423,13 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>Yes! MoneySeen supports over 150 international currencies with real-time exchange
                                     rates. You can track accounts in multiple currencies and view consolidated reports
                                     in your preferred base currency.</p>
                             </div>
                         </div>
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -361,13 +439,13 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>Absolutely! Set up custom alerts for upcoming bills, low balances, unusual spending,
                                     and budget limits. You'll receive notifications via email, SMS, or push
                                     notifications on your mobile device.</p>
                             </div>
                         </div>
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -377,13 +455,13 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>Yes, MoneySeen is available on both iOS and Android devices. The mobile app includes
                                     all the features of the web version, optimized for on-the-go financial management.
                                 </p>
                             </div>
                         </div>
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -393,13 +471,13 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>Yes, you can securely share access with trusted partners, family members, or
                                     financial advisors. You control what information they can see and what actions they
                                     can perform on your account.</p>
                             </div>
                         </div>
-                        <div class="py-6">
+                        <div class="faq-item py-6">
                             <button
                                 class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                                 onclick="toggleFaq(this)">
@@ -409,7 +487,7 @@
                                     <polyline points="6 9 12 15 18 9"></polyline>
                                 </svg>
                             </button>
-                            <div class="max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
+                            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base">
                                 <p>MoneySeen will send you immediate alerts if a scheduled payment fails or if you miss
                                     a bill deadline. We also provide suggestions for next steps and can help you set up
                                     automatic payments to prevent future missed payments.</p>
