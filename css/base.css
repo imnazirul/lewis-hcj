@@ -20,9 +20,9 @@
 .heading_1 {
     color: #000;
     font-family: "Inter", sans-serif;
-    font-size: 56px;
+    font-size: 48px;
     font-style: normal;
     font-weight: 500;
-    line-height: 64px; /* 114.286% */
+    line-height: 60px; /* 114.286% */
 }
 
