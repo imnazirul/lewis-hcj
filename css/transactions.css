@@ -1,0 +1,34 @@
+/* Transactions Section */
+.transactions-section {
+	background: white;
+	padding: 5rem 2rem;
+}
+
+.transactions-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 4rem;
+	align-items: center;
+}
+
+.transactions-content h2 {
+	font-size: 2rem;
+	font-weight: 700;
+	margin-bottom: 1rem;
+	color: #333;
+}
+
+.transactions-content p {
+	color: #666;
+	margin-bottom: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.transactions-container {
+		grid-template-columns: 1fr;
+		text-align: center;
+	}
+} 

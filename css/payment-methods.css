@@ -1,0 +1,34 @@
+/* Payment Methods Section */
+.payment-methods {
+	background: white;
+	padding: 2rem;
+	text-align: center;
+}
+
+.payment-methods h3 {
+	margin-bottom: 1.5rem;
+	color: #333;
+}
+
+.payment-logos {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 2rem;
+	flex-wrap: wrap;
+}
+
+.payment-logos img {
+	height: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.payment-logos {
+		gap: 1rem;
+	}
+
+	.payment-logos img {
+		height: 30px;
+	}
+} 
