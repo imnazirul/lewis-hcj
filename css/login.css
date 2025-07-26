@@ -1,0 +1,5 @@
+@media (max-width: 768px) {
+  .right-side-dashboard {
+    display: none;
+  }
+}
