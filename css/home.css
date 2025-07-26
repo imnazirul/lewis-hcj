@@ -761,17 +761,17 @@ body {
 	align-items: center;
 }
 
-.smart-budgets-content h2 {
-	font-size: 2.5rem;
-	font-weight: 700;
+.smart-budgets-content h3 {
+	font-size: 2rem;
+	font-weight: 600;
 	margin-bottom: 1rem;
-	color: #333;
+	color: #000;
 }
 
 .smart-budgets-content p {
 	color: #666;
 	margin-bottom: 2rem;
-	font-size: 1.1rem;
+	font-size: 0.9rem;
 }
 
 .btn-demo {
@@ -801,9 +801,9 @@ body {
 
 .financial-flow-content h2 {
 	font-size: 2rem;
-	font-weight: 700;
+	font-weight: 600;
 	margin-bottom: 1rem;
-	color: #333;
+	color: #000;
 }
 
 .financial-flow-content p {
