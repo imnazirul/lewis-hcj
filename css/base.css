@@ -1,3 +1,9 @@
+/* FAQ Accordion Open State */
+.faq-item.active .faq-answer {
+  max-height: 500px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
 
 
 .container{
