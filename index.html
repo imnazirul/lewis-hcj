@@ -15,54 +15,58 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-
   <body class="bg-white">
     <!-- Hero Section -->
     <section
       class="relative min-h-screen overflow-hidden bg-[url('./public/bg.jpeg')] bg-cover bg-center"
     >
-      <div class="container mx-auto px-5">
+      <div class="mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Navbar -->
-        <nav class="flex justify-between items-center py-6 px-8 relative z-10">
+        <nav
+          class="flex justify-between items-center py-4 sm:py-6 relative z-10"
+        >
           <div>
             <a href="#home">
-              <img src="./public/logo.png" alt="MoneyClean Logo"  />
+              <img
+                src="./public/logo.png"
+                alt="MoneyClean Logo"
+                class="h-8 sm:h-10"
+              />
             </a>
           </div>
           <!-- Rounded Navigation Container -->
           <div
             class="hidden md:flex bg-[#496a51] backdrop-blur border border-white/10 rounded-full py-2.5 px-6"
           >
-            <ul class="flex gap-8 list-none m-0">
+            <ul class="flex gap-6 xl:gap-8 list-none m-0">
               <li>
                 <a
                   href="#home"
-                  class="text-white font-medium text-base hover:text-lime-200 transition"
+                  class="text-white font-medium text-sm xl:text-base hover:text-lime-200 transition"
                   >Home</a
                 >
               </li>
               <li>
                 <a
                   href="#features"
-                  class="text-white font-medium text-base hover:text-lime-200 transition"
+                  class="text-white font-medium text-sm xl:text-base hover:text-lime-200 transition"
                   >Plans & Pricing</a
                 >
               </li>
               <li>
                 <a
                   href="#pricing"
-                  class="text-white font-medium text-base hover:text-lime-200 transition"
+                  class="text-white font-medium text-sm xl:text-base hover:text-lime-200 transition"
                   >Download</a
                 >
               </li>
               <li>
                 <a
                   href="#contact"
-                  class="text-white font-medium text-base hover:text-lime-200 transition"
+                  class="text-white font-medium text-sm xl:text-base hover:text-lime-200 transition"
                   >Contact</a
                 >
               </li>
@@ -71,23 +75,23 @@
           <div class="hidden md:flex gap-3">
             <a
               href="./login.html"
-              class="bg-white/20 backdrop-blur text-white px-6 py-2 rounded-full border border-white/30 font-medium transition hover:bg-white/30"
+              class="bg-white/20 backdrop-blur text-white px-4 xl:px-6 py-2 rounded-full border border-white/30 font-medium text-sm xl:text-base transition hover:bg-white/30"
               >Login</a
             >
             <a
               href="#signup"
-              class="bg-white/20 text-white px-6 py-2 rounded-full font-medium shadow-lg transition hover:-translate-y-0.5"
+              class="bg-white/20 text-white px-4 xl:px-6 py-2 rounded-full font-medium text-sm xl:text-base shadow-lg transition hover:-translate-y-0.5"
               >Signup</a
             >
           </div>
           <button
-            class="menu-toggle flex md:hidden items-center justify-center bg-white/10 rounded-full w-12 h-12 border-none cursor-pointer z-20"
+            class="menu-toggle flex md:hidden items-center justify-center bg-white/10 rounded-full w-10 h-10 sm:w-12 sm:h-12 border-none cursor-pointer z-20"
             aria-label="Open menu"
           >
-            <img src="./public/merged.png" alt="Menu Icon" class="h-7" />
+            <img src="./public/merged.png" alt="Menu Icon" class="h-6 sm:h-7" />
           </button>
           <div
-            class="mobile-menu flex-col absolute top-16 right-5 bg-[#1b4426] bg-opacity-95 rounded-xl shadow-lg p-6 gap-6 z-50 hidden md:hidden"
+            class="mobile-menu flex-col absolute top-16 right-4 sm:right-5 bg-[#1b4426] bg-opacity-95 rounded-xl shadow-lg p-6 gap-6 z-50 hidden md:hidden"
           >
             <a href="#home" class="text-white text-lg font-medium">Home</a>
             <a href="#features" class="text-white text-lg font-medium"
@@ -112,28 +116,32 @@
           </div>
         </nav>
         <!-- Hero Content -->
-        <div class="text-center pt-16 px-8 text-white relative z-10">
+        <div
+          class="text-center pt-8 sm:pt-12 lg:pt-16 px-4 sm:px-8 text-white relative z-10"
+        >
           <h1
-            class="text-[72px] font-medium text-white text-white mb-6 leading-tight tracking-tight"
+            class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-[72px] font-medium text-white mb-4 sm:mb-6 leading-tight tracking-tight"
           >
             Smarter Money Management,<br />All in One Dashboard
           </h1>
           <p
-            class="text-xl mb-10 opacity-90 max-w-2xl mx-auto leading-relaxed font-normal"
+            class="text-base sm:text-lg lg:text-xl mb-8 sm:mb-10 opacity-90 max-w-2xl mx-auto leading-relaxed font-normal"
           >
             Track, optimize, and grow your finances with real-time insights,
             AI-driven budgeting, and secure multi-account access—all from one
             place.
           </p>
-          <div class="flex flex-wrap justify-center gap-4 mb-16">
+          <div
+            class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-12 sm:mb-16"
+          >
             <a
               href="#get-started"
-              class="bg-white/20 text-white px-8 py-3 rounded-full font-semibold text-lg shadow-lg transition hover:-translate-y-1 inline-flex items-center gap-2 justify-center"
+              class="bg-white/20 text-white px-6 sm:px-8 py-3 rounded-full font-semibold text-base sm:text-lg shadow-lg transition hover:-translate-y-1 inline-flex items-center gap-2 justify-center"
               >Start for Free →</a
             >
             <a
               href="#learn-more"
-              class="bg-white/20 text-white px-8 py-3 rounded-full font-semibold text-lg transition hover:-translate-y-1 inline-flex items-center gap-2 justify-center"
+              class="bg-white/20 text-white px-6 sm:px-8 py-3 rounded-full font-semibold text-base sm:text-lg transition hover:-translate-y-1 inline-flex items-center gap-2 justify-center"
               >Explore Dashboard</a
             >
           </div>
@@ -141,66 +149,85 @@
             <img
               src="./public/hero.svg"
               alt="MoneySeen Dashboard Preview"
-              class="w-full h-auto rounded-2xl translate-y-2 shadow-2xl border border-white/20"
+              class="w-full h-auto rounded-xl sm:rounded-2xl translate-y-2 shadow-2xl border border-white/20"
             />
           </div>
         </div>
       </div>
       <!-- end .container -->
     </section>
-
     <!-- Payment Methods Section -->
-    <section class="bg-white py-8 my-24 text-center py-32">
-      <div class="container mx-auto">
-        <h3 class="text-[#1BB15F] mb-6 text-xl font-semibold">
+    <section class="bg-white py-8 my-12 sm:my-24 text-center py-16 sm:py-32">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 class="text-[#1BB15F] mb-6 text-lg sm:text-xl font-semibold">
           Securely Integrated Payments
         </h3>
-        <div class="flex justify-center items-center gap-8 flex-wrap">
-          <img src="./public/GooglePay.png" alt="Google Pay" class="h-10" />
+        <div
+          class="flex justify-center items-center gap-4 sm:gap-6 lg:gap-8 flex-wrap"
+        >
+          <img
+            src="./public/GooglePay.png"
+            alt="Google Pay"
+            class="h-8 sm:h-10"
+          />
           <img
             src="./public/AmericanExpress.png"
             alt="American Express"
-            class="h-10"
+            class="h-8 sm:h-10"
           />
-          <img src="./public/ApplePay.png" alt="Apple Pay" class="h-10" />
-          <img src="./public/Mastercard.png" alt="Mastercard" class="h-10" />
-          <img src="./public/Stripe.png" alt="Stripe" class="h-10" />
-          <img src="./public/Payoneer.png" alt="Payoneer" class="h-10" />
-          <img src="./public/Visa.png" alt="Visa" class="h-10" />
+          <img
+            src="./public/ApplePay.png"
+            alt="Apple Pay"
+            class="h-8 sm:h-10"
+          />
+          <img
+            src="./public/Mastercard.png"
+            alt="Mastercard"
+            class="h-8 sm:h-10"
+          />
+          <img src="./public/Stripe.png" alt="Stripe" class="h-8 sm:h-10" />
+          <img src="./public/Payoneer.png" alt="Payoneer" class="h-8 sm:h-10" />
+          <img src="./public/Visa.png" alt="Visa" class="h-8 sm:h-10" />
         </div>
       </div>
     </section>
-
     <!-- One Dashboard Section -->
-    <section class="bg-white text-center">
+    <section class="bg-white px-4 lg:px-7 text-center">
       <div class="mx-auto">
-        <h2 class="text-[56px] font-medium text-black my-2 text-center">
+        <h2
+          class="text-3xl sm:text-4xl lg:text-5xl xl:text-[56px] font-medium text-black my-2 text-center"
+        >
           One Dashboard. Every Account.
         </h2>
-        <p class="text-lg text-gray-700 max-w-4xl mx-auto mb-12">
+        <p
+          class="text-base sm:text-lg text-gray-700 max-w-4xl mx-auto mb-8 sm:mb-12"
+        >
           Consolidate all your accounts in one place. Track debt, credit,
           savings, and investments. Monitor balances, track transactions, and
           see your financial picture at a glance.
         </p>
-        <div class="bg-[url('./public/transaction-base.svg')] relative mx-auto max-w-[1200px] h-[850px] bg-cover bg-center bg-no-repeat">
+        <div
+          class="bg-[url('./public/transaction-base.svg')] relative mx-auto max-w-[1200px] h-[400px] sm:h-[550px] lg:h-[850px] bg-cover bg-center bg-no-repeat"
+        >
           <img
             src="./public/transaction-one.svg"
             alt="Complete Dashboard View"
-            class="h-auto w-[410px] right-7 absolute top-40 "
+            class="h-auto w-[200px] sm:w-[280px] lg:w-[410px] right-4 sm:right-7 absolute top-12 sm:top-20 lg:top-40"
           />
           <img
             src="./public/transaction-two.svg"
             alt="Complete Dashboard View"
-            class="h-auto w-[630px] left-20 absolute bottom-20"
+            class="h-auto w-[280px] sm:w-[400px] lg:w-[630px] left-8 sm:left-16 lg:left-20 absolute bottom-8 sm:bottom-16 lg:bottom-20"
           />
         </div>
       </div>
     </section>
-
     <!-- Smart Budgets Section -->
-    <section class="bg-white py-20">
-      <div class="container mx-auto">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <section class="bg-white py-12 sm:py-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-16 items-center"
+        >
           <div class="flex justify-center mb-8 md:mb-0">
             <img
               src="./public/budget.svg"
@@ -208,9 +235,15 @@
               class="w-full h-auto"
             />
           </div>
-          <div class="md:w-[512px]">
-            <h3 class="heading_1">Smart Budgets That Keep You on Track</h3>
-            <p class="paragraph mt-3">
+          <div class="md:w-full lg:w-[512px]">
+            <h3
+              class="heading_1 text-3xl sm:text-4xl lg:text-5xl font-medium text-black mb-4 sm:mb-6"
+            >
+              Smart Budgets That Keep You on Track
+            </h3>
+            <p
+              class="paragraph mt-3 text-base sm:text-lg text-gray-700 leading-relaxed"
+            >
               Whether it's monthly expenses or long-term goals, MoneyClean helps
               you break down your expenses and stay within your limits.
             </p>
@@ -218,15 +251,20 @@
         </div>
       </div>
     </section>
-
     <!-- Financial Flow Section -->
-    <section class="bg-white py-20">
+    <section class="bg-white py-12 sm:py-20">
       <div
-        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-16 items-center"
       >
         <div>
-          <h2 class="heading_1">Your Financial Flow, Month to Month</h2>
-          <p class="paragraph mt-3">
+          <h2
+            class="heading_1 text-3xl sm:text-4xl lg:text-5xl font-medium text-black mb-4 sm:mb-6"
+          >
+            Your Financial Flow, Month to Month
+          </h2>
+          <p
+            class="paragraph mt-3 text-base sm:text-lg text-gray-700 leading-relaxed"
+          >
             Visualize how your income compares to your expenses with intuitive
             charts. No surprises. Just financial clarity.
           </p>
@@ -240,45 +278,61 @@
         </div>
       </div>
     </section>
-
     <!-- Payment Section -->
-    <section class="bg-white py-20">
+    <section class="bg-white py-12 sm:py-20">
       <div
-        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 items-center"
+        class="w-full max-w-screen-2xl flex flex-col lg:flex-row max-sm:justify-center max-xl:px-4 gap-8 sm:gap-16 items-center mx-auto"
       >
         <!-- Left Side - Payment Cards (4 columns) -->
-        <div class="flex flex-col items-center text-center">
+        <div
+          class="lg:w-[40%] border w-full rounded-2xl sm:rounded-3xl flex-col items-center text-center"
+        >
           <img
-            src="./public/payment1.png"
+            src="./public/Stocks Container.svg"
             alt="Payment Cards"
-            class="w-full max-w-xs h-auto mb-8 rounded-xl shadow-lg"
+            class="w-full"
           />
-          <h3 class="text-lg font-bold text-gray-800 mb-4">
-            Never Miss a Payment Again
-          </h3>
-          <p class="text-gray-600 text-sm max-w-xs">
-            Stay on top of bills with a color-coded and category-based view.
-            MoneySeen helps you track every payment effortlessly.
-          </p>
+          <div class="p-4 pb-7 my-7">
+            <h3
+              style="font-weight: 600"
+              class="text-lg sm:text-[20px] text-left text-[#010101] mb-4"
+            >
+              Never Miss a Payment Again
+            </h3>
+            <p
+              style="width: calc(100% - 20%)"
+              class="text-gray-600 text-left text-sm"
+            >
+              Stay on top of bills with a color-coded and category-based view.
+              MoneySeen helps you track every payment effortlessly.
+            </p>
+          </div>
         </div>
         <!-- Right Side - Transaction Dashboard (8 columns) -->
-        <div class="flex flex-col items-center text-center col-span-2">
+        <div
+          class="flex border rounded-2xl sm:rounded-3xl lg:w-[60%] flex-col items-center"
+        >
           <img
-            src="./public/payment2.png"
+            src="./public/Transactions Container.svg"
             alt="Transaction Dashboard"
-            class="w-full max-w-lg h-auto mb-8 rounded-xl shadow-lg"
+            class="w-full"
           />
-          <h3 class="text-2xl font-bold text-gray-800 mb-4">
-            Track, Review, Repeat.
-          </h3>
-          <p class="text-gray-600 text-base max-w-md">
-            MoneySeen isn't just a snapshot — it's a daily companion. From your
-            morning coffee to monthly rent, track every transaction with ease.
-          </p>
+          <!-- <div class="bg-gradient-to-t from-[#fff] to-[#ffffff00] h-20 -mt-20"></div> -->
+          <div class="w-full px-4">
+            <h3
+              class="text-xl sm:text-2xl text-left font-bold text-[#010101] mb-4"
+            >
+              Track, Review, Repeat.
+            </h3>
+            <p class="text-gray-600 text-sm sm:text-base max-w-md pb-5">
+              MoneySeen isn't just a snapshot — it's a daily companion. From
+              your morning coffee to monthly rent, track every transaction with
+              ease.
+            </p>
+          </div>
         </div>
       </div>
     </section>
-
     <!-- Testimonials Section -->
     <section class="bg-white py-20 overflow-hidden">
       <div class="max-w-6xl mx-auto">
@@ -607,7 +661,6 @@
         </div>
       </div>
     </section>
-
     <!-- Banner Section -->
     <!-- <section class="banner-section">
         <div class="banner-overlay"></div>
@@ -620,16 +673,19 @@
             </a>
         </div>
     </section> -->
-
     <!-- FAQ Section -->
-    <section class="bg-white py-20">
-      <div class="max-w-6xl mx-auto">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-start">
-          <div class="pr-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-6">
+    <section class="bg-white py-12 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-24 items-start"
+        >
+          <div class="pr-4 sm:pr-8">
+            <h2
+              class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4 sm:mb-6"
+            >
               Your Financial Flow, Month to Month
             </h2>
-            <p class="text-gray-600 text-base">
+            <p class="text-gray-600 text-sm sm:text-base">
               Visualize how your income compares to your expenses with intuitive
               charts. No surprises — just financial clarity.
             </p>
@@ -637,9 +693,9 @@
           <div>
             <div class="flex flex-col border p-3 divide-y divide-gray-200">
               <!-- FAQ Item -->
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   How often is my financial data updated?
@@ -654,7 +710,7 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
                     Your financial data is updated in real-time as transactions
@@ -664,9 +720,9 @@
                   </p>
                 </div>
               </div>
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   Does MoneySeen support international currencies?
@@ -681,7 +737,7 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
                     Yes! MoneySeen supports over 150 international currencies
@@ -691,9 +747,9 @@
                   </p>
                 </div>
               </div>
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   Can I get bill reminders and alerts?
@@ -708,19 +764,19 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
-                    Absolutely! Set up custom alerts for upcoming bills, low
-                    balances, unusual spending, and budget limits. You'll
-                    receive notifications via email, SMS, or push notifications
-                    on your mobile device.
+                    Set up custom alerts for upcoming bills, low balances,
+                    unusual spending, and budget limits. You'll receive
+                    notifications via email, SMS, or push notifications on your
+                    mobile device.
                   </p>
                 </div>
               </div>
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   Is there a mobile app available?
@@ -735,7 +791,7 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
                     Yes, MoneySeen is available on both iOS and Android devices.
@@ -744,9 +800,9 @@
                   </p>
                 </div>
               </div>
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   Can I share my account with a partner or advisor?
@@ -761,7 +817,7 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
                     Yes, you can securely share access with trusted partners,
@@ -771,9 +827,9 @@
                   </p>
                 </div>
               </div>
-              <div class="faq-item py-6">
+              <div class="faq-item py-4 sm:py-6">
                 <button
-                  class="w-full text-left text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
+                  class="w-full text-left text-base sm:text-lg font-medium text-gray-800 flex justify-between items-center focus:outline-none"
                   onclick="toggleFaq(this)"
                 >
                   What happens if I miss a payment or bill?
@@ -788,7 +844,7 @@
                   </svg>
                 </button>
                 <div
-                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-base"
+                  class="faq-answer max-h-0 overflow-hidden transition-all duration-300 text-gray-600 text-sm sm:text-base"
                 >
                   <p>
                     MoneySeen will send you immediate alerts if a scheduled
@@ -803,8 +859,7 @@
         </div>
       </div>
     </section>
-
-     <!-- Footer Section -->
+    <!-- Footer Section -->
     <section
       class="relative min-h-[50vh] bg-cover bg-center bg-no-repeat"
       style="background-image: url('./public/footer.png')"
@@ -812,8 +867,12 @@
       <div
         class="absolute inset-0 bg-[url('./public/Footer.png')] w-full h-full"
       ></div>
-      <div class="relative z-10 max-w-6xl mx-auto text-white py-16">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10 items-start">
+      <div
+        class="relative z-10 max-w-6xl mx-auto text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-6 sm:gap-10 mb-8 sm:mb-10 items-start"
+        >
           <div class="flex flex-col">
             <div class="flex items-center gap-2 mb-4">
               <img src="./public/logo.png" alt="MoneySeen Logo" class="h-8" />
@@ -889,10 +948,10 @@
           </div>
         </div>
         <div
-          class="flex flex-col md:flex-row justify-between items-center gap-6 border-t border-white/20 pt-6 text-sm opacity-80"
+          class="flex flex-col md:flex-row justify-between items-center gap-4 sm:gap-6 border-t border-white/20 pt-6 text-sm opacity-80"
         >
           <div>© Copyright 2025</div>
-          <div class="flex gap-6">
+          <div class="flex gap-4 sm:gap-6">
             <a href="#" class="text-white/80 hover:text-white"
               >Privacy Policy</a
             >
