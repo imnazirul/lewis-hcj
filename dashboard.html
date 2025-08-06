@@ -2734,18 +2734,19 @@
         </div>
 
         <!-- Notification List -->
-        <div id="notification-list" class="divide-y h-[480px] overflow-y-auto divide-gray-100">
+        <div
+          id="notification-list"
+          class="divide-y h-[480px] overflow-y-auto divide-gray-100"
+        >
           <!-- Notification Item 1 -->
-   
         </div>
       </div>
-      
     </div>
 
     <!-- search popup -->
-         <div class=" search_popup w-full max-w-md mx-auto">
-        <!-- Close Button -->
-         <div class="flex items-center justify-end">
+    <div class="search_popup w-full max-w-md mx-auto">
+      <!-- Close Button -->
+      <div class="flex items-center justify-end">
         <button
           class="flex items-center close_search_popup justify-center mb-4 w-10 h-10 rounded-full bg-white text-black hover:bg-gray-100 hover:text-black"
           aria-label="Close notifications"
@@ -2768,96 +2769,245 @@
         </button>
       </div>
 
-        <!-- Search Panel -->
-        <div class="bg-white rounded-b-xl rounded-t-[24px] shadow-lg overflow-hidden">
-            <!-- Search Input -->
-            <div class="py-2 -space-y-[7px] z-10">
-                <label for="search-input" class="sr-only">Search for accounts, transactions, holdings, categories</label>
-                <div class="relative flex items-center border rounded-full px-4 py-2 border-green-500">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search text-gray-500 mr-2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                    <input
-                        id="search-input"
-                        type="text"
-                        placeholder="Search for accounts, transactions, holdings, categories"
-                        class="flex-1 py-1.5 outline-none text-gray-900 placeholder-gray-500 bg-transparent"
-                    />
-                </div>
-            </div>
-
-            <!-- Suggestions Heading -->
-            <h3 class="text-base font-normal text-gray-900 px-4 py-2">Suggestions</h3>
-
-            <!-- Suggestion List -->
-            <div class="divide-y divide-gray-100">
-                <!-- Highlighted Suggestion Item (Transaction) -->
-                <div class="flex items-center gap-4 py-3 px-4 text-white" style="background: linear-gradient(to bottom, #4CAF50, #8BC34A);">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-white bg-opacity-20">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dollar-sign"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="font-normal text-sm">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs">Transaction</div>
-                </div>
-
-                <!-- Other Suggestion Items (Account/Category) -->
-                <div class="flex items-center gap-4 py-3 px-4">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gas-pump"><path d="M6 3v14"/><path d="M18 22V8L6 17"/><path d="M2 8h20"/><path d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/><path d="M7 22h10"/><path d="M12 14v4"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="font-normal text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs text-gray-500">Account</div>
-                </div>
-
-                <div class="flex items-center gap-4 py-3 px-4">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gas-pump"><path d="M6 3v14"/><path d="M18 22V8L6 17"/><path d="M2 8h20"/><path d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/><path d="M7 22h10"/><path d="M12 14v4"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs text-gray-500">Category</div>
-                </div>
-                <div class="flex items-center gap-4 py-3 px-4">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gas-pump"><path d="M6 3v14"/><path d="M18 22V8L6 17"/><path d="M2 8h20"/><path d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/><path d="M7 22h10"/><path d="M12 14v4"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs text-gray-500">Category</div>
-                </div>
-                <div class="flex items-center gap-4 py-3 px-4">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gas-pump"><path d="M6 3v14"/><path d="M18 22V8L6 17"/><path d="M2 8h20"/><path d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/><path d="M7 22h10"/><path d="M12 14v4"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs text-gray-500">Category</div>
-                </div>
-                <div class="flex items-center gap-4 py-3 px-4">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gas-pump"><path d="M6 3v14"/><path d="M18 22V8L6 17"/><path d="M2 8h20"/><path d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"/><path d="M7 22h10"/><path d="M12 14v4"/></svg>
-                    </div>
-                    <div class="flex-1">
-                        <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
-                    </div>
-                    <div class="text-xs text-gray-500">Category</div>
-                </div>
-
-          
-            </div>
+      <!-- Search Panel -->
+      <div
+        class="bg-white rounded-b-xl rounded-t-[24px] shadow-lg overflow-hidden"
+      >
+        <!-- Search Input -->
+        <div class="py-2 -space-y-[7px] z-10">
+          <label for="search-input" class="sr-only"
+            >Search for accounts, transactions, holdings, categories</label
+          >
+          <div
+            class="relative flex items-center border rounded-full px-4 py-2 border-green-500"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-search text-gray-500 mr-2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Search for accounts, transactions, holdings, categories"
+              class="flex-1 py-1.5 outline-none text-gray-900 placeholder-gray-500 bg-transparent"
+            />
+          </div>
         </div>
+
+        <!-- Suggestions Heading -->
+        <h3 class="text-base font-normal text-gray-900 px-4 py-2">
+          Suggestions
+        </h3>
+
+        <!-- Suggestion List -->
+        <div class="divide-y divide-gray-100">
+          <!-- Highlighted Suggestion Item (Transaction) -->
+          <div
+            class="flex items-center gap-4 py-3 px-4 text-white"
+            style="background: linear-gradient(to bottom, #4caf50, #8bc34a)"
+          >
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-white bg-opacity-20"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-dollar-sign"
+              >
+                <line x1="12" x2="12" y1="2" y2="22" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="font-normal text-sm">Lyft Jun 18th 2025 $12.67</div>
+            </div>
+            <div class="text-xs">Transaction</div>
+          </div>
+
+          <!-- Other Suggestion Items (Account/Category) -->
+          <div class="flex items-center gap-4 py-3 px-4">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-gas-pump"
+              >
+                <path d="M6 3v14" />
+                <path d="M18 22V8L6 17" />
+                <path d="M2 8h20" />
+                <path
+                  d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"
+                />
+                <path d="M7 22h10" />
+                <path d="M12 14v4" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="font-normal text-sm text-gray-900">
+                Lyft Jun 18th 2025 $12.67
+              </div>
+            </div>
+            <div class="text-xs text-gray-500">Account</div>
+          </div>
+
+          <div class="flex items-center gap-4 py-3 px-4">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-gas-pump"
+              >
+                <path d="M6 3v14" />
+                <path d="M18 22V8L6 17" />
+                <path d="M2 8h20" />
+                <path
+                  d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"
+                />
+                <path d="M7 22h10" />
+                <path d="M12 14v4" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
+            </div>
+            <div class="text-xs text-gray-500">Category</div>
+          </div>
+          <div class="flex items-center gap-4 py-3 px-4">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-gas-pump"
+              >
+                <path d="M6 3v14" />
+                <path d="M18 22V8L6 17" />
+                <path d="M2 8h20" />
+                <path
+                  d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"
+                />
+                <path d="M7 22h10" />
+                <path d="M12 14v4" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
+            </div>
+            <div class="text-xs text-gray-500">Category</div>
+          </div>
+          <div class="flex items-center gap-4 py-3 px-4">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-gas-pump"
+              >
+                <path d="M6 3v14" />
+                <path d="M18 22V8L6 17" />
+                <path d="M2 8h20" />
+                <path
+                  d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"
+                />
+                <path d="M7 22h10" />
+                <path d="M12 14v4" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
+            </div>
+            <div class="text-xs text-gray-500">Category</div>
+          </div>
+          <div class="flex items-center gap-4 py-3 px-4">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-gas-pump"
+              >
+                <path d="M6 3v14" />
+                <path d="M18 22V8L6 17" />
+                <path d="M2 8h20" />
+                <path
+                  d="M14 14h6a2 2 0 0 0 2-2V2H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z"
+                />
+                <path d="M7 22h10" />
+                <path d="M12 14v4" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <div class="text-sm text-gray-900">Lyft Jun 18th 2025 $12.67</div>
+            </div>
+            <div class="text-xs text-gray-500">Category</div>
+          </div>
+        </div>
+      </div>
     </div>
- 
 
     <script src="./js/dashboard.js"></script>
     <script src="./js/popup.js"></script>
     <script src="./js/search-popup.js"></script>
     <script src="./js/notification.js"></script>
-
   </body>
 </html>
