@@ -1,0 +1,11 @@
+.active.faq-item {
+  border-radius: var(--xl, 16px);
+  border: 1px solid rgba(0, 0, 0, 0);
+  background: var(
+    --Gradient,
+    linear-gradient(178deg, #0d743b -32.88%, #fce166 151.27%)
+  );
+  color: white;
+}
+
+
